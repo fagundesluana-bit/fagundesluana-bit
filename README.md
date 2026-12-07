@@ -1,5 +1,7 @@
-
-# Olá! Eu sou a Luana Fagundes 
+<p align="center">
+  <img src="./banner-fagundes.png" width="100%" />
+</p>
+# Luana Fagundes
 
 🎓 Estudante de ADS e Ciência da Computação.
 
