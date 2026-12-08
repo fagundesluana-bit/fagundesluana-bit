@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner-fagundes.png" width="100%" />
+  <img src="https://raw.githubusercontent.com/fagundesluana-bit/fagundesluana-bit/main/banner-fagundes.png" width="100%" alt="Welcome to Fagundes's GitHub">
 </p>
 # Luana Fagundes
 
