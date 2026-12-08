@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/fagundesluana-bit/fagundesluana-bit/main/banner-fagundes.png" width="100%" alt="Welcome to Fagundes's GitHub">
-</p>
+![Banner Fagundes](https://raw.githubusercontent.com/fagundesluana-bit/fagundesluana-bit/main/banner-fagundes.png)
+
 # Luana Fagundes
 
 🎓 Estudante de ADS e Ciência da Computação.
