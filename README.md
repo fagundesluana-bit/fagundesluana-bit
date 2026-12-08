@@ -1,11 +1,11 @@
-![Banner Fagundes](https://github.com/fagundesluana-bit/fagundesluana-bit/blob/main/banner-fagundes.png.png?raw=true)
+[![Banner Fagundes](https://github.com/fagundesluana-bit/fagundesluana-bit/blob/main/banner-fagundes.png.png?raw=true)]
 
 <table>
   <tr>
-    <td width="110" valign="top" align="left">
-      <img src="https://github.com/fagundesluana-bit/fagundesluana-bit/blob/main/Imagem-Lu.jpeg?raw=true" width="110" height="110" style="border-radius: 12px; aspect-ratio: 1 / 1;" alt="Luana Fagundes">
+    <td width="140" valign="middle" align="left">
+      <img src="https://github.com/fagundesluana-bit/fagundesluana-bit/blob/main/Photo-Lu.jpeg?raw=true" width="140" height="140" style="border-radius: 16px; aspect-ratio: 1 / 1;" alt="Luana Fagundes">
     </td>
-    <td valign="top">
+    <td valign="middle">
 
 ## About me
 
