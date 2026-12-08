@@ -20,13 +20,14 @@ Este espaço reúne projetos, estudos e experiências que representam minha evol
 
 *Focused on growth. Driven by curiosity.*
 
-    </td>
-  </tr>
-</table>
+ 
 
----
 
 ## Tech Stack
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
 
 <sub>LANGUAGES</sub>
 
@@ -38,19 +39,31 @@ Este espaço reúne projetos, estudos e experiências que representam minha evol
 <img src="https://img.shields.io/badge/MicroPython-222222?style=flat-square&logo=micropython&logoColor=white" alt="MicroPython">
 <img src="https://img.shields.io/badge/C%2B%2B-222222?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
 
+    </td>
+    <td valign="top" width="50%">
+
 <sub>DATABASE</sub>
 
 <img src="https://img.shields.io/badge/SQL-222222?style=flat-square" alt="SQL">
 <img src="https://img.shields.io/badge/phpMyAdmin-222222?style=flat-square&logo=phpmyadmin&logoColor=white" alt="phpMyAdmin">
 
+<br><br>
+
 <sub>TOOLS & PLATFORMS</sub>
 
-<img src="https://img.shields.io/badge/VS_Code-222222?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code">
+<img src="https://img.shields.io/badge/VS_Code-222222?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code">
 <img src="https://img.shields.io/badge/Git-222222?style=flat-square&logo=git&logoColor=white" alt="Git">
 <img src="https://img.shields.io/badge/GitHub-222222?style=flat-square&logo=github&logoColor=white" alt="GitHub">
 <img src="https://img.shields.io/badge/Wokwi-222222?style=flat-square" alt="Wokwi">
+
+<br><br>
 
 <sub>CONCEPTS & PROTOCOLS</sub>
 
 <img src="https://img.shields.io/badge/IoT-222222?style=flat-square" alt="IoT">
 <img src="https://img.shields.io/badge/MQTT-222222?style=flat-square" alt="MQTT">
+
+    </td>
+  </tr>
+</table>
+
