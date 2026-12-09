@@ -44,3 +44,18 @@
   <img src="https://img.shields.io/badge/MQTT-181818?style=flat-square" alt="MQTT"/>
 </p>
 
+
+<h2 align="center">Connect with me</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/luana-fagundes-a46b573bb/" target="_blank">
+    <img src="https://img.shields.io/badge/LINKEDIN-181818?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/fagundesluana-bit" target="_blank">
+    <img src="https://img.shields.io/badge/GITHUB-181818?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="mailto:fagundesluana@icloud.com">
+    <img src="https://img.shields.io/badge/EMAIL-181818?style=flat-square&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
