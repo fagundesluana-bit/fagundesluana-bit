@@ -34,47 +34,23 @@
  
 
 
-## Tech Stack
+<h2 align="center">Technologies</h2>
 
-<table>
-  <tr>
-    <td valign="top" width="50%">
-
-<sub>LANGUAGES</sub>
-
-<img src="https://img.shields.io/badge/HTML5-222222?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-222222?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-<img src="https://img.shields.io/badge/JavaScript-222222?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
-<img src="https://img.shields.io/badge/PHP-222222?style=flat-square&logo=php&logoColor=white" alt="PHP">
-<img src="https://img.shields.io/badge/Python-222222?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/MicroPython-222222?style=flat-square&logo=micropython&logoColor=white" alt="MicroPython">
-<img src="https://img.shields.io/badge/C%2B%2B-222222?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
-
-    </td>
-    <td valign="top" width="50%">
-
-<sub>DATABASE</sub>
-
-<img src="https://img.shields.io/badge/SQL-222222?style=flat-square" alt="SQL">
-<img src="https://img.shields.io/badge/phpMyAdmin-222222?style=flat-square&logo=phpmyadmin&logoColor=white" alt="phpMyAdmin">
-
-<br><br>
-
-<sub>TOOLS & PLATFORMS</sub>
-
-<img src="https://img.shields.io/badge/VS_Code-222222?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code">
-<img src="https://img.shields.io/badge/Git-222222?style=flat-square&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-222222?style=flat-square&logo=github&logoColor=white" alt="GitHub">
-<img src="https://img.shields.io/badge/Wokwi-222222?style=flat-square" alt="Wokwi">
-
-<br><br>
-
-<sub>CONCEPTS & PROTOCOLS</sub>
-
-<img src="https://img.shields.io/badge/IoT-222222?style=flat-square" alt="IoT">
-<img src="https://img.shields.io/badge/MQTT-222222?style=flat-square" alt="MQTT">
-
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-181818?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-181818?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JAVASCRIPT-181818?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/PHP-181818?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/PYTHON-181818?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/MICROPYTHON-181818?style=flat-square&logo=micropython&logoColor=white" alt="MicroPython"/>
+  <img src="https://img.shields.io/badge/C++-181818?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/SQL-181818?style=flat-square&logo=mysql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/PHPMYADMIN-181818?style=flat-square&logo=phpmyadmin&logoColor=white" alt="phpMyAdmin"/>
+  <img src="https://img.shields.io/badge/VISUAL_STUDIO_CODE-181818?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code"/>
+  <img src="https://img.shields.io/badge/GIT-181818?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GITHUB-181818?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/WOKWI-181818?style=flat-square" alt="Wokwi"/>
+  <img src="https://img.shields.io/badge/IOT-181818?style=flat-square" alt="IoT"/>
+  <img src="https://img.shields.io/badge/MQTT-181818?style=flat-square" alt="MQTT"/>
+</p>
 
