@@ -1,24 +1,35 @@
 
 ![Banner Fagundes](https://github.com/fagundesluana-bit/fagundesluana-bit/blob/main/banner-fagundes.png.png?raw=true)
 
-<table>
+<h2 align="center">About me</h2>
+
+<table border="0">
   <tr>
-    <td width="160" valign="middle" align="left">
-      <img src="https://github.com/fagundesluana-bit/fagundesluana-bit/blob/main/Photo-Lu.jpeg?raw=true" width="140" height="140" alt="Luana Fagundes">
+    <td width="70%" valign="middle">
+      <p>
+        Concluindo minha formação em <strong>Análise e Desenvolvimento de Sistemas</strong>,
+        com ingresso previsto em <strong>Ciência da Computação</strong>.
+      </p>
+
+      <p>
+        Interesse em desenvolvimento de software, programação e soluções tecnológicas.
+        Este espaço reúne projetos, estudos e experiências que representam minha evolução na área.
+      </p>
+
+      <p>
+        <em>Focused on growth. Driven by curiosity.</em>
+      </p>
     </td>
-    <td valign="middle">
 
-## About me
-
-*Technology · Software Development · Continuous Learning*
-
-Concluindo minha formação em **Análise e Desenvolvimento de Sistemas**, com ingresso previsto em **Ciência da Computação**.
-
-Interesse em desenvolvimento de software, programação e soluções tecnológicas.
-
-Este espaço reúne projetos, estudos e experiências que representam minha evolução na área.
-
-*Focused on growth. Driven by curiosity.*
+    <td width="30%" align="center" valign="middle">
+      <img
+        src="https://github.com/fagundesluana-bit/fagundesluana-bit/blob/main/Photo-Lu.jpeg?raw=true"
+        width="150"
+        alt="Luana Fagundes"
+      />
+    </td>
+  </tr>
+</table>
 
  
 
