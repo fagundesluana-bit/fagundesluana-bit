@@ -115,15 +115,26 @@ Sistema de monitoramento de segurança e registro de auditorias.
 
 <div align="center">
 
-<img height="150" alt="GitHub Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fagundesluana-bit&theme=github_dark" />
-<img height="150" alt="Top Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=fagundesluana-bit&theme=github_dark" />
+### Estatísticas
+
+<img height="165" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=fagundesluana-bit&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=8b949e&rank_icon=github" />
 
 <br/><br/>
 
-<img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=fagundesluana-bit&theme=transparent&hide_border=true&stroke=6e7681&ring=8b949e&fire=8b949e&currStreakNum=8b949e&sideNums=8b949e&currStreakLabel=8b949e&sideLabels=6e7681&dates=6e7681" />
+### Linguagens mais usadas
+
+<img height="165" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fagundesluana-bit&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" />
 
 <br/><br/>
 
-<img alt="Contribution Activity" src="https://ghchart.rshah.org/6e7681/fagundesluana-bit" />
+### Sequência de contribuições
+
+<img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=fagundesluana-bit&theme=transparent&hide_border=true&stroke=484f58&ring=8b949e&fire=ffffff&currStreakNum=ffffff&sideNums=c9d1d9&currStreakLabel=ffffff&sideLabels=8b949e&dates=6e7681" />
+
+<br/><br/>
+
+### Atividade
+
+<img alt="Contribution Activity" src="https://github-readme-activity-graph.vercel.app/graph?username=fagundesluana-bit&bg_color=0d1117&color=c9d1d9&line=8b949e&point=ffffff&area=true&area_color=484f58&hide_border=true&hide_title=true" />
 
 </div>
