@@ -113,38 +113,17 @@ Sistema de monitoramento de segurança e registro de auditorias.
 </table>
 
 
+<div align="center">
 
-<h2 align="center">GitHub Statistics</h2>
+<img height="150" alt="GitHub Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fagundesluana-bit&theme=github_dark" />
+<img height="150" alt="Top Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=fagundesluana-bit&theme=github_dark" />
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <h3>PROFILE</h3>
-      <strong>fagundesluana-bit</strong>
-      <p>GitHub Developer</p>
-    </td>
-    <td align="center">
-      <h3>REPOSITORIES</h3>
-      <strong>3</strong>
-      <p>Public Projects</p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <h3>TECHNOLOGIES</h3>
-      PHP · SQL · Python
-      <p>HTML · CSS · JavaScript</p>
-    </td>
-    <td align="center">
-      <h3>FOCUS</h3>
-      <strong>Software Development</strong>
-      <p>Continuous Learning</p>
-    </td>
-  </tr>
-</table>
+<br/><br/>
 
-<h2 align="center">Featured Projects</h2>
+<img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=fagundesluana-bit&theme=transparent&hide_border=true&stroke=6e7681&ring=8b949e&fire=8b949e&currStreakNum=8b949e&sideNums=8b949e&currStreakLabel=8b949e&sideLabels=6e7681&dates=6e7681" />
 
-<p align="center">
-  User Management · Inventory Management · Security Audit Monitoring
-</p>
+<br/><br/>
+
+<img alt="Contribution Activity" src="https://ghchart.rshah.org/6e7681/fagundesluana-bit" />
+
+</div>
