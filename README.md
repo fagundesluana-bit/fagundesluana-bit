@@ -114,21 +114,37 @@ Sistema de monitoramento de segurança e registro de auditorias.
 
 
 
-<div align="center">
+<h2 align="center">GitHub Statistics</h2>
 
-<img height="165" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" />
-<img height="165" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top Languages" />
+<table align="center">
+  <tr>
+    <td align="center">
+      <h3>PROFILE</h3>
+      <strong>fagundesluana-bit</strong>
+      <p>GitHub Developer</p>
+    </td>
+    <td align="center">
+      <h3>REPOSITORIES</h3>
+      <strong>3</strong>
+      <p>Public Projects</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3>TECHNOLOGIES</h3>
+      PHP · SQL · Python
+      <p>HTML · CSS · JavaScript</p>
+    </td>
+    <td align="center">
+      <h3>FOCUS</h3>
+      <strong>Software Development</strong>
+      <p>Continuous Learning</p>
+    </td>
+  </tr>
+</table>
 
-<br/>
+<h2 align="center">Featured Projects</h2>
 
-<img src="https://streak-stats.demolab.com?user=fagundesluana-bit&theme=transparent&hide_border=true&stroke=6e7681&ring=8b949e&fire=8b949e&currStreakNum=8b949e&sideNums=8b949e&currStreakLabel=8b949e&sideLabels=6e7681&dates=6e7681" alt="GitHub Streak" />
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fagundesluana-bit/fagundesluana-bit/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fagundesluana-bit/fagundesluana-bit/output/github-snake.svg" />
-  <img alt="Contribution Activity" src="https://raw.githubusercontent.com/fagundesluana-bit/fagundesluana-bit/output/github-snake.svg" />
-</picture>
-
-</div>
+<p align="center">
+  User Management · Inventory Management · Security Audit Monitoring
+</p>
