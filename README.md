@@ -115,27 +115,14 @@ Sistema de monitoramento de segurança e registro de auditorias.
 
 
 
+## GitHub Statistics
 
-<h2 align="center">GitHub Statistics</h2>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=fagundesluana-bit&hide_title=true&hide_border=true&show_icons=false&include_all_commits=true&count_private=true&bg_color=0D1117&text_color=C9D1D9&title_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=fagundesluana-bit\&hide_title=true\&hide_border=true\&show_icons=false\&include_all_commits=true\&count_private=true\&bg_color=0D1117\&text_color=C9D1D9\&title_color=FFFFFF)" width="49%" alt="GitHub Stats"/>   \<img src="[https://streak-stats.demolab.com?user=fagundesluana-bit&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=C9D1D9&sideLabels=8B949E&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF](https://streak-stats.demolab.com?user=fagundesluana-bit\&hide_border=true\&background=0D1117\&ring=FFFFFF\&fire=FFFFFF\&currStreakLabel=C9D1D9\&sideLabels=8B949E\&dates=8B949E\&currStreakNum=FFFFFF\&sideNums=FFFFFF)" width="49%" alt="GitHub Streak"/> \</p>
 
-<table>
-<tr>
-<td width="50%" align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=fagundesluana-bit&hide_title=true&hide_border=true&show_icons=false&include_all_commits=true&count_private=true&bg_color=0D1117&text_color=C9D1D9&title_color=FFFFFF" width="100%" alt="GitHub Stats"/>
-</td>
-<td width="50%" align="center">
-<img src="https://streak-stats.demolab.com?user=fagundesluana-bit&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=C9D1D9&sideLabels=8B949E&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" width="100%" alt="GitHub Streak"/>
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fagundesluana-bit&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9" width="55%" alt="Top Languages"/>
-</td>
-</tr>
-</table>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=fagundesluana-bit&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=fagundesluana-bit\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=FFFFFF\&text_color=C9D1D9)" width="55%" alt="Top Languages"/> \</p>
 
-<h2 align="center">Contribution Activity</h2>
+## Contribution Activity
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fagundesluana-bit&bg_color=0D1117&color=C9D1D9&line=FFFFFF&point=FFFFFF&area_color=30363D&area=true&hide_border=true" width="100%" alt="Contribution Activity"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://ghchart.rshah.org/BFC3C9/fagundesluana-bit](https://ghchart.rshah.org/BFC3C9/fagundesluana-bit)" width="100%" alt="GitHub Contribution Calendar"/>
+\</p>
