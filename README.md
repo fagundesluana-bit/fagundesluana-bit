@@ -113,11 +113,18 @@ Sistema de monitoramento de segurança e registro de auditorias.
 </table>
 
 
-<h2 align="center">GitHub Statistics</h2>
+## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fagundesluana-bit&hide_title=true&hide_border=true&show_icons=false&include_all_commits=true&count_private=true&bg_color=0D1117&text_color=C9D1D9&title_color=FFFFFF" width="49%" alt="GitHub Stats"/>
-  <img src="https://streak-stats.demolab.com?user=fagundesluana-bit&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=C9D1D9&sideLabels=8B949E&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" width="49%" alt="GitHub Streak"/>
+  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fagundesluana-bit&hide_title=true&hide_border=true&show_icons=false&include_all_commits=true&count_private=true&bg_color=0D1117&text_color=C9D1D9&title_color=FFFFFF)
+</p>
+
+<p align="center">
+  ![GitHub Streak](https://streak-stats.demolab.com?user=fagundesluana-bit&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=C9D1D9&sideLabels=8B949E&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF)
+</p>
+
+<p align="center">
+  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fagundesluana-bit&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9)
 </p>
 
 <p align="center">
