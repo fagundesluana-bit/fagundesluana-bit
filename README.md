@@ -114,26 +114,16 @@ Sistema de monitoramento de segurança e registro de auditorias.
 
 
 
-<h2 align="center">GitHub Statistics</h2>
+<div align="center">
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=fagundesluana-bit&hide_title=true&hide_border=true&show_icons=false&include_all_commits=true&count_private=true&bg_color=0D1117&text_color=C9D1D9&title_color=FFFFFF" width="100%" alt="GitHub Stats"/>
-    </td>
-    <td align="center">
-      <img src="https://streak-stats.demolab.com?user=fagundesluana-bit&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=C9D1D9&sideLabels=8B949E&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" width="100%" alt="GitHub Streak"/>
-    </td>
-  </tr>
-</table>
+<!-- GitHub Stats + Top Languages -->
+<img height="165" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=fagundesluana-bit&show_icons=true&hide_border=true&theme=transparent&title_color=8b949e&text_color=6e7681&icon_color=8b949e&rank_icon=github" />
+<img height="165" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fagundesluana-bit&layout=compact&hide_border=true&theme=transparent&title_color=8b949e&text_color=6e7681" />
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fagundesluana-bit&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9" width="55%" alt="Top Languages"/>
-</p>
+<!-- GitHub Streak -->
+<img height="165" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=fagundesluana-bit&theme=transparent&hide_border=true&stroke=6e7681&ring=8b949e&fire=8b949e&currStreakNum=8b949e&sideNums=8b949e&currStreakLabel=8b949e&sideLabels=6e7681&dates=6e7681" />
 
-<h2 align="center">Contribution Activity</h2>
+<!-- Contribution Activity -->
+<img alt="Contribution Activity" src="https://github-readme-activity-graph.vercel.app/graph?username=fagundesluana-bit&bg_color=00000000&color=8b949e&line=6e7681&point=8b949e&area=true&area_color=6e7681&hide_border=true" />
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/BFC3C9/fagundesluana-bit" width="100%" alt="GitHub Contribution Calendar"/>
-</p>
-
+</div>
