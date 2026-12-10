@@ -116,14 +116,19 @@ Sistema de monitoramento de segurança e registro de auditorias.
 
 <div align="center">
 
-<!-- GitHub Stats + Top Languages -->
-<img height="165" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=fagundesluana-bit&show_icons=true&hide_border=true&theme=transparent&title_color=8b949e&text_color=6e7681&icon_color=8b949e&rank_icon=github" />
-<img height="165" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fagundesluana-bit&layout=compact&hide_border=true&theme=transparent&title_color=8b949e&text_color=6e7681" />
+<img height="165" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" />
+<img height="165" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top Languages" />
 
-<!-- GitHub Streak -->
-<img height="165" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=fagundesluana-bit&theme=transparent&hide_border=true&stroke=6e7681&ring=8b949e&fire=8b949e&currStreakNum=8b949e&sideNums=8b949e&currStreakLabel=8b949e&sideLabels=6e7681&dates=6e7681" />
+<br/>
 
-<!-- Contribution Activity -->
-<img alt="Contribution Activity" src="https://github-readme-activity-graph.vercel.app/graph?username=fagundesluana-bit&bg_color=00000000&color=8b949e&line=6e7681&point=8b949e&area=true&area_color=6e7681&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=fagundesluana-bit&theme=transparent&hide_border=true&stroke=6e7681&ring=8b949e&fire=8b949e&currStreakNum=8b949e&sideNums=8b949e&currStreakLabel=8b949e&sideLabels=6e7681&dates=6e7681" alt="GitHub Streak" />
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fagundesluana-bit/fagundesluana-bit/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fagundesluana-bit/fagundesluana-bit/output/github-snake.svg" />
+  <img alt="Contribution Activity" src="https://raw.githubusercontent.com/fagundesluana-bit/fagundesluana-bit/output/github-snake.svg" />
+</picture>
 
 </div>
