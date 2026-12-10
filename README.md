@@ -59,3 +59,59 @@
   </a>
 </p>
 
+
+<h2 align="center">Featured Projects</h2>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3 align="center">User Management</h3>
+      <p align="center">
+        Sistema de gerenciamento de usuários, com foco em organização e controle de acesso.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/PHP-181818?style=flat-square&logo=php&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MySQL-181818?style=flat-square&logo=mysql&logoColor=white"/>
+      </p>
+      <p align="center">
+        <a href="https://github.com/fagundesluana-bit/User_Management">
+          <img src="https://img.shields.io/badge/VIEW_PROJECT-181818?style=flat-square&logo=github&logoColor=white"/>
+        </a>
+      </p>
+    </td>
+
+
+</table>
+    <td width="33%" valign="top">
+      <h3 align="center">Inventory Management</h3>
+      <p align="center">
+        Sistema voltado ao gerenciamento e controle de estoque.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/PHP-181818?style=flat-square&logo=php&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MySQL-181818?style=flat-square&logo=mysql&logoColor=white"/>
+      </p>
+      <p align="center">
+        <a href="https://github.com/fagundesluana-bit/Inventory-management">
+          <img src="https://img.shields.io/badge/VIEW_PROJECT-181818?style=flat-square&logo=github&logoColor=white"/>
+        </a>
+      </p>
+    </td>
+
+    <td width="33%" valign="top">
+      <h3 align="center">Security Audit Monitoring</h3>
+      <p align="center">
+        Sistema de monitoramento de segurança e registro de auditorias.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/PHP-181818?style=flat-square&logo=php&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MySQL-181818?style=flat-square&logo=mysql&logoColor=white"/>
+      </p>
+      <p align="center">
+        <a href="https://github.com/fagundesluana-bit/Security-audit-monitoring">
+          <img src="https://img.shields.io/badge/VIEW_PROJECT-181818?style=flat-square&logo=github&logoColor=white"/>
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
